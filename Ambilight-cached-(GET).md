@@ -122,4 +122,4 @@ This resource returns a JSON object with key/value pairs. See the JSON example f
     "layer2":
     {
         etc.
-    }}`                                                            
+    }}` 

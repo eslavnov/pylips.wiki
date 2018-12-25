@@ -1,0 +1,22 @@
+# REST API Method: POST audio/volume
+Returns the TV volume.
+
+## URL
+http://ip-address:1926/6/audio/volume
+## Format
+json
+## HTTP Method
+GET
+## Response
+This resource accepts a JSON object with key/value pairs. It is allowed to send an object containing only the key/value pairs that need to be changed. See the JSON example for how these key/value pairs are passed.
+
+### Keys
+* muted (boolean): Set to true to mute the sound or false to unmute the sound.
+* current (integer number): The new volume setting. This should be between the min and max as returned by [GET audio/volume].
+
+### JSON example
+
+`{"muted": false,
+     "current": 18,
+     "min": 0,
+     "max": 60}`

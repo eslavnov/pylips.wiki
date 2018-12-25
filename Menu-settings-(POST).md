@@ -1,5 +1,5 @@
 # REST API Method: POST menuitems/settings/current
-By POSTing a list of menu's node ids we can get their current status.
+Send a POST request with a list of menu's node ids to get their current status.
 (Beats me why it's a POST method in this API...)
 ## URL
 http://ip-address:1926/6/menuitems/settings/current

@@ -1,0 +1,19 @@
+# REST API Method: POST menuitems/settings/current
+By POSTing a list of menu's node ids we can get their current status.
+(Beats me why it's a POST method in this API...)
+## URL
+http://ip-address:1926/6/menuitems/settings/current
+## Format
+json
+## HTTP Method
+POST
+## Upload data
+This resource accepts a JSON object with key/value pairs. See the JSON example for how these key/value pairs are passed.
+### Keys
+* nodes (list): A list of objects:
+  * nodeid (integer number): An id of the node
+### JSON example
+`{"nodes":[{"nodeid":2131230774}]}`
+## Response example
+`{"values":[{"value":{"Nodeid":2131230774,"Controllable":true,"Available":true,"string_id":"Switch on","data":{"value":false}}}],"version":0}`
+

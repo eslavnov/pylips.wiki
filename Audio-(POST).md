@@ -1,5 +1,5 @@
 # REST API Method: POST audio/volume
-Returns the TV volume.
+Changes the TV volume.
 
 ## URL
 http://ip-address:1926/6/audio/volume
@@ -12,7 +12,7 @@ This resource accepts a JSON object with key/value pairs. It is allowed to send 
 
 ### Keys
 * muted (boolean): Set to true to mute the sound or false to unmute the sound.
-* current (integer number): The new volume setting. This should be between the min and max as returned by [GET audio/volume].
+* current (integer number): The new volume setting. This should be between the min and max as returned by [Audio (GET)](https://github.com/eslavnov/pylips/wiki/Audio-(GET)).
 
 ### JSON example
 

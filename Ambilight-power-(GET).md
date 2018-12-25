@@ -1,5 +1,5 @@
 # REST API Method: GET ambilight/power
-Returns ambilight power state (on/off).
+Returns ambilight power status (on/off).
 ## URL
 http://ip-address:1926/6/ambilight/power
 ## Format

@@ -1,1 +1,33 @@
-Welcome to the pylips wiki!
+# PHILIPS TV (2016+) JOINTSPACE API REFERENCE (UNOFFICIAL)
+
+The TV's API is roughly based on JointSpace with a current version of 6.2. The only available official documentation that I was able to find is for JointSpace version 1, which is incredibly outdated. 
+
+Since no official API documentation is available, I've decided to collect and document to the best of my knowledge all endpoints that are working in API version 6+ (Philips TVs 2016-2018). This API reference is based on:
+* Official JointSpace documentation
+* Community endpoints (various endpoints discovered by community over the years)
+* Endpoints discovered by using a man-in-the-middle attack on an iPhone running an official Philips TV remote app (this finally allowed to discover an endpoint responsible for toggling 'Ambilight + Hue' mode)
+
+All endpoints in API reference are tested and fully working, unless explicitly marked otherwise. Some channel endpoints are missing since I can not test them until January 2018. Any comments, new endpoints and fixes to the API reference are extremely welcome.
+
+## TABLE OF CONTENTS
+1. [Ambilight cached (GET)](https://github.com/eslavnov/Pylips/wiki/Ambilight-cached-(GET))
+1. [Ambilight cached (POST)](https://github.com/eslavnov/Pylips/wiki/Ambilight-cached-(POST))
+1. [Ambilight config (GET)](https://github.com/eslavnov/Pylips/wiki/Ambilight-config-(GET))
+1. [Ambilight config (POST)](https://github.com/eslavnov/Pylips/wiki/Ambilight-config-(POST))
+1. [Ambilight lounge (GET)](https://github.com/eslavnov/Pylips/wiki/Ambilight-lounge-(GET))
+1. [Ambilight lounge (POST)](https://github.com/eslavnov/Pylips/wiki/Ambilight-lounge-(POST))
+1. [Ambilight measured (GET)](https://github.com/eslavnov/Pylips/wiki/Ambilight-measured-(GET))
+1. [Ambilight mode (GET)](https://github.com/eslavnov/Pylips/wiki/Ambilight-mode-(GET))
+1. [Ambilight mode (POST)](https://github.com/eslavnov/Pylips/wiki/Ambilight-mode-(POST))
+1. [Ambilight power (GET)](https://github.com/eslavnov/Pylips/wiki/Ambilight-power-(GET))
+1. [Ambilight power (POST)](https://github.com/eslavnov/Pylips/wiki/Ambilight-power-(POST))
+1. [Ambilight proccesed (GET)](https://github.com/eslavnov/Pylips/wiki/Ambilight-proccesed-(GET))
+1. [Ambilight supported styles (GET)](https://github.com/eslavnov/Pylips/wiki/Ambilight-supported-styles-(GET))
+1. [Ambilight topology (GET)](https://github.com/eslavnov/Pylips/wiki/Ambilight-topology-(GET))
+1. [Audio (GET)](https://github.com/eslavnov/Pylips/wiki/Audio-(GET))
+1. [Audio (POST)](https://github.com/eslavnov/Pylips/wiki/Audio-(POST))
+1. [Input key (POST)](https://github.com/eslavnov/Pylips/wiki/Input-key-(POST))
+1. [Settings menu (current) (POST)](https://github.com/eslavnov/Pylips/wiki/Settings-menu-(current)-(POST))
+1. [Settings menu structure (GET)](https://github.com/eslavnov/Pylips/wiki/Settings-menu-structure-(GET))
+1. [Settings menu update (POST)](https://github.com/eslavnov/Pylips/wiki/Settings-menu-update-(POST))
+1. [System (GET)](https://github.com/eslavnov/Pylips/wiki/System-(GET))

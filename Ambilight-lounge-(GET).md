@@ -11,14 +11,14 @@ This resource returns a JSON object with key/value pairs. See the JSON example f
 
 ### Keys
 * color (object): An object containing color settings:
-  * hue (integer number)
-  * saturation (integer number)
-  * brightness (integer number)
+  * hue (integer)
+  * saturation (integer)
+  * brightness (integer)
 * colordelta (object): An object containing color delta (?) settings:
   * hue (integer number)
-  * saturation (integer number)
-  * brightness (integer number)
-* speed (integer number): Unknown (?)
+  * saturation (integer)
+  * brightness (integer)
+* speed (integer): Unknown (?)
 * mode (string): Unknown (?)
 ### JSON example
 `{"color":{"hue":155,"saturation":240,"brightness":180},"colordelta":{"hue":20,"saturation":25,"brightness":100},"speed":45,"mode":"Default"}`

@@ -11,9 +11,9 @@ All endpoints in API reference are tested and fully working unless explicitly ma
 
 Send requests with the tool's `get` or `post` commands or use cURL:
 
-`curl -X GET --digest --insecure -u %username%:%password% https://%ip_address%:1926/6/%endpoint%`
+```curl -X GET --digest --insecure -u %username%:%password% https://%ip_address%:1926/6/%endpoint%```
 
-`curl -X POST --digest --insecure -u %username%:%password% https://%ip_address%:1926/6/%endpoint% -d '%body%'`
+```curl -X POST --digest --insecure -u %username%:%password% https://%ip_address%:1926/6/%endpoint% -d '%body%'```
 
 ## TABLE OF CONTENTS
 &nbsp; &nbsp; &nbsp; &nbsp; **Ambilight:**
@@ -41,7 +41,7 @@ Send requests with the tool's `get` or `post` commands or use cURL:
 1. [Audio (GET)](https://github.com/eslavnov/Pylips/wiki/Audio-(GET))
 1. [Audio (POST)](https://github.com/eslavnov/Pylips/wiki/Audio-(POST))
 
-   **TV channels:**
+   (TO BE UPDATED) **TV channels:** 
 1. [Channel list (GET)](https://github.com/eslavnov/Pylips/wiki/Channel-list-(GET))
 1. [EPG source (GET)](https://github.com/eslavnov/Pylips/wiki/EPG-source-(GET))
 1. [Recordings (GET)](https://github.com/eslavnov/Pylips/wiki/Recordings-(GET))

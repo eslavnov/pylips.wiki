@@ -9,25 +9,53 @@ Since no official API documentation is available, I've decided to collect and do
 
 All endpoints in API reference are tested and fully working unless explicitly marked otherwise. Some channel endpoints are missing since I can not test them until January 2018. Any comments, new endpoints and fixes to the API reference are incredibly welcome.
 
+Send requests with the tool's `get` or `post` commands or use cURL:
+
+`curl -X GET --digest --insecure -u %username%:%password% https://%ip_address%:1926/6/%endpoint%`
+
+`curl -X POST --digest --insecure -u %username%:%password% https://%ip_address%:1926/6/%endpoint% -d '%body%'`
+
 ## TABLE OF CONTENTS
-1. [Ambilight cached (GET)](https://github.com/eslavnov/Pylips/wiki/Ambilight-cached-(GET))
-1. [Ambilight cached (POST)](https://github.com/eslavnov/Pylips/wiki/Ambilight-cached-(POST))
-1. [Ambilight config (GET)](https://github.com/eslavnov/Pylips/wiki/Ambilight-config-(GET))
-1. [Ambilight config (POST)](https://github.com/eslavnov/Pylips/wiki/Ambilight-config-(POST))
-1. [Ambilight lounge (GET)](https://github.com/eslavnov/Pylips/wiki/Ambilight-lounge-(GET))
-1. [Ambilight lounge (POST)](https://github.com/eslavnov/Pylips/wiki/Ambilight-lounge-(POST))
-1. [Ambilight measured (GET)](https://github.com/eslavnov/Pylips/wiki/Ambilight-measured-(GET))
-1. [Ambilight mode (GET)](https://github.com/eslavnov/Pylips/wiki/Ambilight-mode-(GET))
-1. [Ambilight mode (POST)](https://github.com/eslavnov/Pylips/wiki/Ambilight-mode-(POST))
+&nbsp; &nbsp; &nbsp; &nbsp; **Ambilight:**
 1. [Ambilight power (GET)](https://github.com/eslavnov/Pylips/wiki/Ambilight-power-(GET))
 1. [Ambilight power (POST)](https://github.com/eslavnov/Pylips/wiki/Ambilight-power-(POST))
-1. [Ambilight proccesed (GET)](https://github.com/eslavnov/Pylips/wiki/Ambilight-proccesed-(GET))
 1. [Ambilight supported styles (GET)](https://github.com/eslavnov/Pylips/wiki/Ambilight-supported-styles-(GET))
+1. [Ambilight config (GET)](https://github.com/eslavnov/Pylips/wiki/Ambilight-config-(GET))
+1. [Ambilight config (POST)](https://github.com/eslavnov/Pylips/wiki/Ambilight-config-(POST))
+1. [Ambilight cached (GET)](https://github.com/eslavnov/Pylips/wiki/Ambilight-cached-(GET))
+1. [Ambilight cached (POST)](https://github.com/eslavnov/Pylips/wiki/Ambilight-cached-(POST))
+1. [Ambilight mode (GET)](https://github.com/eslavnov/Pylips/wiki/Ambilight-mode-(GET))
+1. [Ambilight mode (POST)](https://github.com/eslavnov/Pylips/wiki/Ambilight-mode-(POST))
+1. [Ambilight lounge (GET)](https://github.com/eslavnov/Pylips/wiki/Ambilight-lounge-(GET))
+1. [Ambilight lounge (POST)](https://github.com/eslavnov/Pylips/wiki/Ambilight-lounge-(POST))
+1. [Ambilight proccesed (GET)](https://github.com/eslavnov/Pylips/wiki/Ambilight-proccesed-(GET))
+1. [Ambilight measured (GET)](https://github.com/eslavnov/Pylips/wiki/Ambilight-measured-(GET))
 1. [Ambilight topology (GET)](https://github.com/eslavnov/Pylips/wiki/Ambilight-topology-(GET))
+
+   **Applications:**
+1. [Applications (GET)](https://github.com/eslavnov/Pylips/wiki/Applications-(GET))
+1. [Activities current (GET)](https://github.com/eslavnov/Pylips/wiki/Activities-current-(GET))
+1. [Activities launch (POST)](https://github.com/eslavnov/Pylips/wiki/Activities-launch-(POST))
+
+   **Audio:**
 1. [Audio (GET)](https://github.com/eslavnov/Pylips/wiki/Audio-(GET))
 1. [Audio (POST)](https://github.com/eslavnov/Pylips/wiki/Audio-(POST))
-1. [Input key (POST)](https://github.com/eslavnov/Pylips/wiki/Input-key-(POST))
+
+   **TV channels:**
+1. [Channel list (GET)](https://github.com/eslavnov/Pylips/wiki/Channel-list-(GET))
+1. [EPG source (GET)](https://github.com/eslavnov/Pylips/wiki/EPG-source-(GET))
+1. [Recordings (GET)](https://github.com/eslavnov/Pylips/wiki/Recordings-(GET))
+
+   **TV settings:**
 1. [Settings menu (current) (POST)](https://github.com/eslavnov/Pylips/wiki/Settings-menu-(current)-(POST))
 1. [Settings menu structure (GET)](https://github.com/eslavnov/Pylips/wiki/Settings-menu-structure-(GET))
 1. [Settings menu update (POST)](https://github.com/eslavnov/Pylips/wiki/Settings-menu-update-(POST))
+
+   **TV remote control:**
+1. [Input key (POST)](https://github.com/eslavnov/Pylips/wiki/Input-key-(POST))
+1. [Power state (GET)](https://github.com/eslavnov/Pylips/wiki/Power-state-(GET))
+
+   **Other:**
 1. [System (GET)](https://github.com/eslavnov/Pylips/wiki/System-(GET))
+1. [Storage (GET)](https://github.com/eslavnov/Pylips/wiki/Storage-(GET))
+1. [Timestamp (GET)](https://github.com/eslavnov/Pylips/wiki/Timestamp-(GET))

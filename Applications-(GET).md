@@ -1,5 +1,5 @@
 # REST API Method: GET applications
-Returns the list of available applications.
+Returns a list of available applications.
 ## URL
 http://ip-address:1926/6/applications
 ## Format

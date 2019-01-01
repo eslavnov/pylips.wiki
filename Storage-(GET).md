@@ -1,7 +1,14 @@
 # REST API Method: GET system/storage
 Returns TV's power state.
 ## URL
-http://ip-address:1926/6/system/storage
+**Android TVs**:
+
+https://ip-address:1926/6/system/storage
+
+**Non-Android TVs:**
+
+http://ip-address:1925/6/system/storage
+
 ## Format
 json
 ## HTTP Method

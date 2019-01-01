@@ -2,7 +2,14 @@
 Returns TV's ambilight mode.
 
 ## URL
-http://ip-address:1926/6/ambilight/mode
+**Android TVs**:
+
+https://ip-address:1926/6/ambilight/mode
+
+**Non-Android TVs:**
+
+http://ip-address:1925/6/ambilight/mode
+
 ## Format
 json
 ## HTTP Method

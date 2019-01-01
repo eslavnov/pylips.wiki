@@ -1,7 +1,10 @@
 # REST API Method: GET channeldb/tv
 Returns a list of channels (?). Requires additional testing in January 2019.
 ## URL
-http://ip-address:1926/6/channeldb/tv
+**Android TVs**:
+
+https://ip-address:1926/6/channeldb/tv
+
 ## Format
 json
 ## HTTP Method

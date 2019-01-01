@@ -2,7 +2,14 @@
 Returns the measured ambilight colours before processing by the internal ambilight algorithm.
 
 ## URL
-http://ip-address:1926/6/ambilight/measured
+**Android TVs**:
+
+https://ip-address:1926/6/ambilight/measured
+
+**Non-Android TVs:**
+
+http://ip-address:1925/6/ambilight/measured
+
 ## Format
 json
 ## HTTP Method

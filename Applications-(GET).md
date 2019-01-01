@@ -1,7 +1,10 @@
 # REST API Method: GET applications
 Returns a list of available applications.
 ## URL
-http://ip-address:1926/6/applications
+**Android TVs**:
+
+https://ip-address:1926/6/applications
+
 ## Format
 json
 ## HTTP Method

@@ -1,7 +1,14 @@
 # REST API Method: GET ambilight/lounge
 Returns the ambilight color settings for LOUNGE mode - no idea what this is.
 ## URL
-http://ip-address:1926/6/ambilight/lounge
+**Android TVs**:
+
+https://ip-address:1926/6/ambilight/lounge
+
+**Non-Android TVs:**
+
+http://ip-address:1925/6/ambilight/lounge
+
 ## Format
 json
 ## HTTP Method

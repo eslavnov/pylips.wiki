@@ -1,7 +1,14 @@
 # REST API Method: GET recordings/list
 Returns a list of recordings. Needs additional testing in January 2019.
 ## URL
-http://ip-address:1926/6/recordings/list
+**Android TVs**:
+
+https://ip-address:1926/6/recordings/list
+
+**Non-Android TVs:**
+
+http://ip-address:1925/6/recordings/list
+
 ## Format
 json
 ## HTTP Method

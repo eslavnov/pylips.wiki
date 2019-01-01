@@ -1,7 +1,10 @@
 # REST API Method: GET activities/current
 Returns the app that is currently open on the TV.
 ## URL
-http://ip-address:1926/6/activities/current
+**Android TVs**:
+
+https://ip-address:1926/6/activities/current
+
 ## Format
 json
 ## HTTP Method

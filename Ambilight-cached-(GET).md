@@ -1,7 +1,14 @@
 # REST API Method: GET ambilight/cached
 Returns the ambilight colours stored in the cache.
 ## URL
-http://ip-address:1926/6/ambilight/cached
+**Android TVs**:
+
+https://ip-address:1926/6/ambilight/cached
+
+**Non-Android TVs:**
+
+http://ip-address:1925/6/ambilight/cached
+
 ## Format
 json
 ## HTTP Method

@@ -1,7 +1,14 @@
 # REST API Method: POST ambilight/lounge
 Controls ambilight LOUNGE settings (does not seem to work for me).
 ## URL
-http://ip-address:1926/6/ambilight/lounge
+**Android TVs**:
+
+https://ip-address:1926/6/ambilight/lounge
+
+**Non-Android TVs:**
+
+http://ip-address:1925/6/ambilight/lounge
+
 ## Format
 json
 ## HTTP Method

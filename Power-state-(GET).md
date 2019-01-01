@@ -1,7 +1,14 @@
 # REST API Method: GET powerstate
 Returns TV's power state.
 ## URL
-http://ip-address:1926/6/powerstate
+**Android TVs**:
+
+https://ip-address:1926/6/powerstate
+
+**Non-Android TVs:**
+
+http://ip-address:1925/6/powerstate
+
 ## Format
 json
 ## HTTP Method

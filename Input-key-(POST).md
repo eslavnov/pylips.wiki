@@ -1,7 +1,14 @@
 # REST API Method: POST input/key
 Sends a key to the TV.
 ## URL
-http://ip-address:1926/6/input/key
+**Android TVs**:
+
+https://ip-address:1926/6/input/key
+
+**Non-Android TVs:**
+
+http://ip-address:1925/6/input/key
+
 ## Format
 json
 ## HTTP Method

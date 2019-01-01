@@ -2,7 +2,14 @@
 Sets TV's ambilight configuration. See [available options](https://github.com/eslavnov/pylips/wiki/Ambilight-supported-styles-(GET)).
 
 ## URL
-http://ip-address:1926/6/ambilight/currentconfiguration
+**Android TVs**:
+
+https://ip-address:1926/6/ambilight/currentconfiguration
+
+**Non-Android TVs:**
+
+http://ip-address:1925/6/ambilight/currentconfiguration
+
 ## Format
 json
 ## HTTP Method

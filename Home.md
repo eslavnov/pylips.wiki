@@ -7,7 +7,19 @@ Since no official API documentation is available, I've decided to collect and do
 * Community endpoints (various endpoints discovered by the community over the years)
 * Endpoints discovered by using a man-in-the-middle attack on an iPhone running an official Philips TV remote app (this finally allowed to discover an endpoint responsible for toggling 'Ambilight + Hue' mode among other things)
 
-All endpoints in API reference are tested and fully working unless explicitly marked otherwise. Some channel endpoints are missing since I can not test them until January 2018. Any comments, new endpoints and fixes to the API reference are incredibly welcome.
+All endpoints in API reference are tested and fully working unless explicitly marked otherwise. Some channel endpoints are missing since I can not test them until January 2019. Any comments, new endpoints and fixes to the API reference are incredibly welcome.
+
+**Differences between Android TVs and non-Android TVs**
+1) Android TVs require pairing, non-Android do not need it
+2) Android TVs need to send username/password with the requests, non-Android do not need it
+3) Android TVs use `https://`, non-Android TV use `http://`
+4) Android TVs primarily use port 1926, non-Android TV use port 1925 only
+
+**General endpoint format**
+
+`%protocol% + %ip_address% + "/" + %api_version% + "/" + %endpoint%`
+
+**Sending requests**
 
 Send requests with the tool's `get` or `post` commands or use cURL:
 

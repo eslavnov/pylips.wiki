@@ -1,7 +1,14 @@
 # REST API Method: GET ambilight/processed
 Returns the ambilight colours calculated by the internal ambilight algorithm.
 ## URL
-http://ip-address:1926/6/ambilight/processed
+**Android TVs**:
+
+https://ip-address:1926/6/ambilight/processed
+
+**Non-Android TVs:**
+
+http://ip-address:1925/6/ambilight/processed
+
 ## Format
 json
 ## HTTP Method

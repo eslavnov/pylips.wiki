@@ -1,7 +1,14 @@
 # REST API Method: GET system
 Returns all system settings. See individual system resources for details.
 ## URL
-http://ip-address:1926/6/system
+**Android TVs**:
+
+https://ip-address:1926/6/system
+
+**Non-Android TVs:**
+
+http://ip-address:1925/6/system
+
 ## Format
 json
 ## HTTP Method

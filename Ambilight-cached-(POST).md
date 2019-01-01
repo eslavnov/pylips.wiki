@@ -1,7 +1,14 @@
 # REST API Method: POST ambilight/cached
 Changes the ambilight mode.
 ## URL
-http://ip-address:1926/6/ambilight/cached
+**Android TVs**:
+
+https://ip-address:1926/6/ambilight/cached
+
+**Non-Android TVs:**
+
+http://ip-address:1925/6/ambilight/cached
+
 ## Format
 json
 ## HTTP Method

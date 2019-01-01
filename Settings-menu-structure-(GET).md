@@ -1,7 +1,10 @@
 # REST API Method: GET menuitems/settings/structure
 Returns the menu items and options. Lots of values to explore here: for example, one of the nodes turns on/off Ambilight + hue.
 ## URL
+**Android TVs**:
+
 http://ip-address:1926/6/menuitems/settings/structure
+
 ## Format
 json
 ## HTTP Method

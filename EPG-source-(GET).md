@@ -1,7 +1,14 @@
 # REST API Method: GET system/epgsource
-Returns TV's power state.
+Returns TV's EPG source.
 ## URL
-http://ip-address:1926/6/system/epgsource
+**Android TVs**:
+
+https://ip-address:1926/6/system/epgsource
+
+**Non-Android TVs:**
+
+http://ip-address:1925/6/system/epgsource
+
 ## Format
 json
 ## HTTP Method

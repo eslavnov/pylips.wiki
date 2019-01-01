@@ -1,7 +1,14 @@
 # REST API Method: GET system/timestamp
 Returns a current timestamp
 ## URL
-http://ip-address:1926/6/system/timestamp
+**Android TVs**:
+
+https://ip-address:1926/6/system/timestamp
+
+**Non-Android TVs:**
+
+http://ip-address:1925/6/system/timestamp
+
 ## Format
 json
 ## HTTP Method

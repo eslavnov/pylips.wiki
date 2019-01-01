@@ -1,7 +1,10 @@
 # REST API Method: POST menuitems/settings/update
 Allows modyfing menu items and settings. Read [this](https://github.com/eslavnov/pylips/wiki/Settings-menu-structure-(GET)) first.
 ## URL
-http://ip-address:1926/6/menuitems/settings/update
+**Android TVs**:
+
+https://ip-address:1926/6/menuitems/settings/update
+
 ## Format
 json
 ## HTTP Method

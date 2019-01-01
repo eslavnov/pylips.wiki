@@ -2,7 +2,14 @@
 Returns the TV volume.
 
 ## URL
-http://ip-address:1926/6/audio/volume
+**Android TVs**:
+
+https://ip-address:1926/6/audio/volume
+
+**Non-Android TVs:**
+
+http://ip-address:1925/6/audio/volume
+
 ## Format
 json
 ## HTTP Method

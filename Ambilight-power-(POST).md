@@ -1,7 +1,14 @@
 # REST API Method: POST ambilight/power
 Turns ambilight on and off.
 ## URL
-http://ip-address:1926/6/ambilight/power
+**Android TVs**:
+
+https://ip-address:1926/6/ambilight/power
+
+**Non-Android TVs:**
+
+http://ip-address:1925/6/ambilight/power
+
 ## Format
 json
 ## HTTP Method

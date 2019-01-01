@@ -1,7 +1,10 @@
 # REST API Method: POST activities/launch
 Launches an application on the TV.
 ## URL
-http://ip-address:1926/6/activities/launch
+**Android TVs**:
+
+https://ip-address:1926/6/activities/launch
+
 ## Format
 json
 ## HTTP Method

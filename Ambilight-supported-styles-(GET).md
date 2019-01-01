@@ -1,7 +1,14 @@
 # REST API Method: GET ambilight/supportedstyles
 Returns the styles supported by the ambilight.
 ## URL
-http://ip-address:1926/6/ambilight/supportedstyles
+**Android TVs**:
+
+https://ip-address:1926/6/ambilight/supportedstyles
+
+**Non-Android TVs:**
+
+http://ip-address:1925/6/ambilight/supportedstyles
+
 ## Format
 json
 ## HTTP Method

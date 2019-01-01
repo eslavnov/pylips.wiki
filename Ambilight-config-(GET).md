@@ -2,7 +2,14 @@
 Returns TV's ambilight configuration.
 
 ## URL
-http://ip-address:1926/6/ambilight/currentconfiguration
+**Android TVs**:
+
+https://ip-address:1926/6/ambilight/currentconfiguration
+
+**Non-Android TVs:**
+
+http://ip-address:1925/6/ambilight/currentconfiguration
+
 ## Format
 json
 ## HTTP Method

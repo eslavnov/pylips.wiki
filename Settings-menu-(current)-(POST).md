@@ -1,7 +1,10 @@
 # REST API Method: POST menuitems/settings/current
 Send a POST request with a list of menu's node ids to get their current status.
 ## URL
-http://ip-address:1926/6/menuitems/settings/current
+**Android TVs**:
+
+https://ip-address:1926/6/menuitems/settings/current
+
 ## Format
 json
 ## HTTP Method

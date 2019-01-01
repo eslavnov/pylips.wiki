@@ -2,7 +2,14 @@
 Returns TV's ambilight topology.
 
 ## URL
-http://ip-address:1926/6/ambilight/topology
+**Android TVs**:
+
+https://ip-address:1926/6/ambilight/topology
+
+**Non-Android TVs:**
+
+http://ip-address:1925/6/ambilight/topology
+
 ## Format
 json
 ## HTTP Method

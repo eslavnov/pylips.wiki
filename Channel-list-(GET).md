@@ -1,5 +1,5 @@
 # REST API Method: GET channeldb/tv
-Returns a list of channels (?). Requires additional testing in January 2019.
+Returns various channel lists. Requires additional testing in January 2019.
 ## URL
 **Android TVs**:
 

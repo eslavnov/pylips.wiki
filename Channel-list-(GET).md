@@ -1,9 +1,14 @@
 # REST API Method: GET channeldb/tv
-Returns various channel lists. Requires additional testing in January 2019.
+Returns various channel lists.
 ## URL
 **Android TVs**:
 
 https://ip-address:1926/6/channeldb/tv
+
+You can also specify a list:
+https://ip-address:1926/6/channeldb/tv/channelLists/all
+https://ip-address:1926/6/channeldb/tv/favoritelLists/all
+
 
 ## Format
 json

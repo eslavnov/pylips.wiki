@@ -6,7 +6,9 @@ Returns various channel lists.
 https://ip-address:1926/6/channeldb/tv
 
 You can also specify a list:
+
 https://ip-address:1926/6/channeldb/tv/channelLists/all
+
 https://ip-address:1926/6/channeldb/tv/favoritelLists/all
 
 

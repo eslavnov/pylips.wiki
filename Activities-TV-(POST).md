@@ -1,5 +1,5 @@
 # REST API Method: GET activities/tv
-Allows to turn a specified TV channel on. See Activities TV (GET) to get the required values for a specific channel.
+Allows to turn a specified TV channel on. See [Activities TV (GET)](https://github.com/eslavnov/pylips/wiki/Activities-TV-(GET)) to get the required values for a specific channel.
 ## URL
 **Android TVs**:
 

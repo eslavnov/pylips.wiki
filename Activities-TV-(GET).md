@@ -1,4 +1,4 @@
-# REST API Method: GET activities/current
+# REST API Method: GET activities/tv
 Returns current TV channel info.
 ## URL
 **Android TVs**:

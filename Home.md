@@ -1,13 +1,13 @@
-# PHILIPS TV (2016+) UNOFFICIAL API REFERENCE
+# PHILIPS TV (2015+) UNOFFICIAL API REFERENCE
 
 The TV's API is roughly based on [JointSpace](http://jointspace.sourceforge.net/) with a current version of 6.2. The only available official documentation that I was able to find is for JointSpace version 1, which is incredibly outdated. 
 
-Since no official API documentation is available, I've decided to collect and document to the best of my knowledge all endpoints that are working in API version 6+ (Philips TVs 2016-2018). This API reference is based on:
+Since no official API documentation is available, I've decided to collect and document to the best of my knowledge all endpoints that are working in API version 6+ (Philips TVs 2016-2018). Most of these endpoints should work for API version 5 as well (2015 Philips TVs), but your mileage may vary. This API reference is based on:
 * [Official JointSpace documentation](http://jointspace.sourceforge.net/projectdata/documentation/jasonApi/1/doc/API.html)
 * Community endpoints (various endpoints discovered by the community over the years)
 * Endpoints discovered by using a man-in-the-middle attack on an iPhone running an official Philips TV remote app (this finally allowed to discover an endpoint responsible for toggling 'Ambilight + Hue' mode among other things)
 
-All endpoints in API reference are tested and fully working unless explicitly marked otherwise. Some channel endpoints are missing since I can not test them until January 2019. Any comments, new endpoints and fixes to the API reference are incredibly welcome.
+All endpoints in API reference are tested and fully working unless explicitly marked otherwise. Any comments, new endpoints and fixes to the API reference are incredibly welcome.
 
 **Differences between Android TVs and non-Android TVs**
 1) Android TVs require pairing, non-Android do not need it
@@ -53,7 +53,7 @@ Send requests with the tool's `get` or `post` commands or use cURL:
 1. [Audio (GET)](https://github.com/eslavnov/Pylips/wiki/Audio-(GET))
 1. [Audio (POST)](https://github.com/eslavnov/Pylips/wiki/Audio-(POST))
 
-   (TO BE UPDATED) **TV channels:** 
+   **TV channels:** 
 1. [Channel list (GET)](https://github.com/eslavnov/Pylips/wiki/Channel-list-(GET))
 1. [EPG source (GET)](https://github.com/eslavnov/Pylips/wiki/EPG-source-(GET))
 1. [Recordings (GET)](https://github.com/eslavnov/Pylips/wiki/Recordings-(GET))

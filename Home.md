@@ -17,7 +17,7 @@ All endpoints in API reference are tested and fully working unless explicitly ma
 
 **General endpoint format**
 
-`%protocol% + %ip_address% + "/" + %api_version% + "/" + %endpoint%`
+`%protocol% + %ip_address% + ":" + %port% + "/" + %api_version% + "/" + %endpoint%`
 
 **Sending requests**
 
@@ -71,3 +71,4 @@ Send requests with the tool's `get` or `post` commands or use cURL:
 1. [System (GET)](https://github.com/eslavnov/Pylips/wiki/System-(GET))
 1. [Storage (GET)](https://github.com/eslavnov/Pylips/wiki/Storage-(GET))
 1. [Timestamp (GET)](https://github.com/eslavnov/Pylips/wiki/Timestamp-(GET))
+1. [Notifychange (POST)](https://github.com/eslavnov/pylips/wiki/Notify-change-(POST))

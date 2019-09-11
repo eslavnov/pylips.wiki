@@ -99,7 +99,7 @@ This resource returns a JSON object with key/value pairs. See the JSON example f
 
 ### Keys
 No official documentation is available. 
-* node_id (integer number) is important since we can get additional info by referencing this id [here](https://github.com/eslavnov/pylips/wiki/Menu-settings-(POST)) and change some settings [here](https://github.com/eslavnov/pylips/wiki/Menu-settings-update-(POST)).
+* node_id (integer number) is important since we can get additional info by referencing this id [here](https://github.com/eslavnov/pylips/wiki/Settings-menu-(current)-(POST)) and change some settings [here](https://github.com/eslavnov/pylips/wiki/Settings-menu-update-(POST)).
 ### JSON example
 `{"node":{"node_id":2131230748,
       "type":"PARENT_NODE",

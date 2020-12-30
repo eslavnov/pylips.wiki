@@ -1,5 +1,10 @@
 # PHILIPS TV (2015+) UNOFFICIAL API REFERENCE
 
+**Update 2020-30-12:** Two years into this project and I have finally thought of looking deeper into my Android TV. I was able to extract and decode the API and now I have its full source code in a fully readable format. I did not spend too much time researching it since I feel like all the endpoints have already been discovered, but it's certainly an interesting read for anybody curious about how this API works/who developed it for Philips. You can see all the endpoints, parameters they take and the exact logic for any part of the API - anything you want. You'll need to grab `/system/priv-app/xtv/oat/arm/xtv.odex`, then use [vdexExtractor](https://github.com/anestisb/vdexExtractor) and [jadx](https://github.com/skylot/jadx) to see the Java code.
+
+
+***
+
 The TV's API is roughly based on [JointSpace](http://jointspace.sourceforge.net/) with a current version of 6.2. The only available official documentation that I was able to find is for JointSpace version 1, which is incredibly outdated. 
 
 Since no official API documentation is available, I've decided to collect and document to the best of my knowledge all endpoints that are working in API version 6+ (Philips TVs 2016-2018). Most of these endpoints should work for API version 5 as well (2015 Philips TVs), but your mileage may vary. This API reference is based on:

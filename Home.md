@@ -1,5 +1,7 @@
 # PHILIPS TV (2015+) UNOFFICIAL API REFERENCE
 
+**Update 2021-01-17:** All the docs have been moved to the repo now. I will leave these wiki pages here not to break any links, but for the most recent version of the documentation please check the [docs in the repo](https://github.com/eslavnov/pylips/blob/master/docs/Home.md).
+
 **Update 2020-30-12:** Two years into this project and I have finally thought of looking deeper into my Android TV. I was able to extract and decode the API and now I have its full source code in a fully readable format. I did not spend too much time researching it since I feel like all the endpoints have already been discovered, but it's certainly an interesting read for anybody curious about how this API works/who developed it for Philips. You can see all the endpoints, parameters they take and the exact logic for any part of the API - anything you want. You'll need to grab `/system/priv-app/xtv/oat/arm/xtv.odex`, then use [vdexExtractor](https://github.com/anestisb/vdexExtractor) and [jadx](https://github.com/skylot/jadx) to see the Java code.
 
 
